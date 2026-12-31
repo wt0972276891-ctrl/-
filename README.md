@@ -1,3 +1,6 @@
+##Summary
+## 摘要
+
 # AI 航海設備操作手冊智慧查詢系統
 
 Building AI course project
