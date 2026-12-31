@@ -1,4 +1,15 @@
 ## Summary
+# AI-Powered Marine Equipment Manual Assistant
+
+Building AI course project
+
+## Summary
+
+This project aims to develop an AI-powered system for searching and understanding marine equipment operation manuals. Using the FURUNO GP-170 GNSS Navigator as an example, the system combines document processing, Optical Character Recognition (OCR), machine translation, and Natural Language Processing (NLP) to help ship officers and marine engineers quickly find operating procedures, alarm descriptions, and troubleshooting information.
+
+The system provides Traditional Chinese summaries of English technical manuals, reducing language barriers and improving information accessibility, equipment management efficiency, and operational safety.
+
+
 ## 摘要
 
 # AI 航海設備操作手冊智慧查詢系統
